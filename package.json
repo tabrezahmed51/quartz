@@ -87,7 +87,7 @@
     "unist-util-visit": "^5.0.0",
     "vfile": "^6.0.1",
     "workerpool": "^8.0.0",
-    "ws": "^8.21.0",
+    "ws": "^8.23.1",
     "yargs": "^17.7.2"
   },
   "devDependencies": {
